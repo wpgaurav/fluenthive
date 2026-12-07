@@ -303,6 +303,8 @@ final class Settings {
 
 		if ( 'fluenthive-theme' === $s['theme_storage_key'] && function_exists( 'md_setting' ) ) {
 			$s['theme_storage_key'] = 'md-theme'; // share the Marketers Delight toggle's choice
+		} elseif ( 'fluenthive-theme' === $s['theme_storage_key'] && current_theme_supports( 'stackless-dark-mode' ) ) {
+			$s['theme_storage_key'] = 'stackless-pro-color-scheme'; // share Stackless Pro's dark-mode choice
 		}
 		if ( $s['rybbit_src'] && $s['rybbit_site_id'] && ! isset( get_option( self::OPTION, array() )['rybbit_enabled'] ) ) {
 			$s['rybbit_enabled'] = true;

@@ -277,6 +277,22 @@ final class Shell {
 		return '<b>' . esc_html( Settings::author() ) . '</b> &middot; ' . esc_html( Settings::brand() );
 	}
 
+	/**
+	 * localStorage key the toggle shares with the site theme.
+	 *
+	 * Sites set up under Marketers Delight saved 'md-theme' (MD's toggle). After a switch
+	 * to Stackless that key is never written again, so follow Stackless Pro's dark-mode
+	 * key instead: it stores the same 'light' / 'dark' values. The saved setting is left
+	 * alone, so a rollback to MD needs no change.
+	 */
+	private static function storage_key(): string {
+		$key = (string) ( Settings::get( 'theme_storage_key' ) ?: 'fluenthive-theme' );
+		if ( 'md-theme' === $key && ! function_exists( 'md_setting' ) && current_theme_supports( 'stackless-dark-mode' ) ) {
+			$key = 'stackless-pro-color-scheme';
+		}
+		return (string) apply_filters( 'fluenthive_theme_storage_key', $key );
+	}
+
 	public static function toggle_enabled(): bool {
 		return Settings::on( 'show_theme_toggle' ) && 'auto' === Settings::get( 'color_scheme' );
 	}
@@ -286,7 +302,7 @@ final class Shell {
 		if ( ! self::toggle_enabled() ) {
 			return;
 		}
-		$key = esc_js( (string) ( Settings::get( 'theme_storage_key' ) ?: 'fluenthive-theme' ) );
+		$key = esc_js( self::storage_key() );
 		wp_print_inline_script_tag( "!function(){try{var t=localStorage.getItem('{$key}');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}}();", array( 'id' => 'fluenthive-theme-bootstrap' ) );
 	}
 
@@ -294,7 +310,7 @@ final class Shell {
 		if ( ! self::toggle_enabled() ) {
 			return;
 		}
-		$key   = esc_js( (string) ( Settings::get( 'theme_storage_key' ) ?: 'fluenthive-theme' ) );
+		$key   = esc_js( self::storage_key() );
 		$light = esc_js( __( 'Switch to light mode', 'fluenthive' ) );
 		$dark  = esc_js( __( 'Switch to dark mode', 'fluenthive' ) );
 		wp_print_inline_script_tag( "!function(){var d=document.documentElement,b=document.querySelector('.fh-theme'),m=window.matchMedia('(prefers-color-scheme: dark)');if(!b)return;function cur(){return d.getAttribute('data-theme')||(m.matches?'dark':'light')}function sync(){var c=cur();b.setAttribute('aria-pressed',c==='dark'?'true':'false');b.setAttribute('aria-label',c==='dark'?'{$light}':'{$dark}');b.setAttribute('title',b.getAttribute('aria-label'))}b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';d.setAttribute('data-theme',n);try{localStorage.setItem('{$key}',n)}catch(e){}sync()});m.addEventListener&&m.addEventListener('change',function(){sync()});sync()}();", array( 'id' => 'fluenthive-theme-toggle' ) );
