@@ -4,7 +4,7 @@ Tags: newsletter, fluentcrm, email archive, substack import, beehiiv
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,10 @@ Yes, from Settings → Tools or with `wp fluenthive import-substack <slug>...`.
     wp fluenthive paid members|reconcile|sweep|grant|revoke|access [<args>]
 
 == Changelog ==
+
+= 1.1.2 =
+* On sites running the Stackless theme with its dark mode, the light/dark toggle on issue pages shares the reader's choice with the rest of the site, so a reader who picks dark mode on your site gets dark mode on your newsletter pages too.
+* Sites that moved from Marketers Delight to Stackless keep this working without changing any settings. Your saved toggle setting stays as it is.
 
 = 1.1.1 =
 * New FluentHive versions now show under Dashboard > Updates and on the Plugins screen even without a license, with a link to the License tab. Installing the update still needs an active license: without one, the update stops with "Activate your FluentHive license to update" instead of WordPress's "Update package not available", and it is never queued as an automatic update.

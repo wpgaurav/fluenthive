@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: FluentHive 1.1.1\n"
+"Project-Id-Version: FluentHive 1.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/fluenthive\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-01T08:08:22+00:00\n"
+"POT-Creation-Date: 2026-12-07T23:14:52+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: fluenthive\n"
@@ -71,848 +71,848 @@ msgstr ""
 msgid "Get the next issue"
 msgstr ""
 
-#: includes/class-settings.php:504
+#: includes/class-settings.php:506
 msgid "Paid"
 msgstr ""
 
-#: includes/class-settings.php:505
+#: includes/class-settings.php:507
 msgid "Every issue, including the paid-only ones, and the full archive."
 msgstr ""
 
-#: includes/class-settings.php:506
+#: includes/class-settings.php:508
 msgid "Paid subscribers"
 msgstr ""
 
 #. translators: %s: tier name
-#: includes/class-settings.php:506
+#: includes/class-settings.php:508
 #: modules/src/class-paid-plans.php:372
 msgid "Managed by FluentHive from FluentCart purchases."
 msgstr ""
 
-#: includes/class-settings.php:544
+#: includes/class-settings.php:546
 msgid "Enter the Substack publication subdomain."
 msgstr ""
 
-#: includes/class-settings.php:698
+#: includes/class-settings.php:700
 msgid "Newsletter name"
 msgstr ""
 
-#: includes/class-settings.php:699
+#: includes/class-settings.php:701
 msgid "Sender name"
 msgstr ""
 
-#: includes/class-settings.php:699
+#: includes/class-settings.php:701
 msgid "Shown on every issue as the email sender."
 msgstr ""
 
-#: includes/class-settings.php:700
+#: includes/class-settings.php:702
 msgid "Byline"
 msgstr ""
 
-#: includes/class-settings.php:700
+#: includes/class-settings.php:702
 msgid "Shown under the newsletter name in the header, for example \"by Jane Doe\". Leave blank to hide."
 msgstr ""
 
-#: includes/class-settings.php:701
+#: includes/class-settings.php:703
 msgid "Sender line"
 msgstr ""
 
-#: includes/class-settings.php:701
+#: includes/class-settings.php:703
 msgid "The \"from\" line on each issue. Default: \"{Sender name} · {Newsletter name}\"."
 msgstr ""
 
-#: includes/class-settings.php:702
+#: includes/class-settings.php:704
 msgid "Tagline"
 msgstr ""
 
-#: includes/class-settings.php:702
+#: includes/class-settings.php:704
 msgid "Used on the archive and in the subscribe box."
 msgstr ""
 
-#: includes/class-settings.php:703
+#: includes/class-settings.php:705
 msgid "Branding"
 msgstr ""
 
-#: includes/class-settings.php:704
+#: includes/class-settings.php:706
 msgid "Header shows"
 msgstr ""
 
-#: includes/class-settings.php:705
+#: includes/class-settings.php:707
 msgid "Logo"
 msgstr ""
 
-#: includes/class-settings.php:705
+#: includes/class-settings.php:707
 msgid "SVG or PNG with a transparent background works best."
 msgstr ""
 
-#: includes/class-settings.php:706
+#: includes/class-settings.php:708
 msgid "Logo for dark mode"
 msgstr ""
 
-#: includes/class-settings.php:706
+#: includes/class-settings.php:708
 msgid "Optional. Falls back to the main logo."
 msgstr ""
 
-#: includes/class-settings.php:707
+#: includes/class-settings.php:709
 msgid "Logo width (px)"
 msgstr ""
 
-#: includes/class-settings.php:707
+#: includes/class-settings.php:709
 msgid "Display width in the header. Height follows the image."
 msgstr ""
 
-#: includes/class-settings.php:708
+#: includes/class-settings.php:710
 msgid "Avatar"
 msgstr ""
 
-#: includes/class-settings.php:708
+#: includes/class-settings.php:710
 msgid "Square photo or mark shown in the header and on each issue. Falls back to the initials."
 msgstr ""
 
-#: includes/class-settings.php:709
+#: includes/class-settings.php:711
 msgid "Avatar initials"
 msgstr ""
 
-#: includes/class-settings.php:709
+#: includes/class-settings.php:711
 msgid "Used when no avatar image is set."
 msgstr ""
 
-#: includes/class-settings.php:710
+#: includes/class-settings.php:712
 msgid "Signup"
 msgstr ""
 
-#: includes/class-settings.php:727
+#: includes/class-settings.php:729
 msgid "Signup form"
 msgstr ""
 
-#: includes/class-settings.php:727
+#: includes/class-settings.php:729
 msgid "The Core Forms form shown on issue pages and the archive. It must be registered with the site FluentCRM consent policy, or signups fail closed."
 msgstr ""
 
-#: includes/class-settings.php:728
+#: includes/class-settings.php:730
 msgid "Custom form shortcode"
 msgstr ""
 
-#: includes/class-settings.php:728
+#: includes/class-settings.php:730
 msgid "Optional. Overrides the form above, for example a different form plugin."
 msgstr ""
 
-#: includes/class-settings.php:729
+#: includes/class-settings.php:731
 msgid "Header button label"
 msgstr ""
 
-#: includes/class-settings.php:733
+#: includes/class-settings.php:735
 msgid "Issue URL base"
 msgstr ""
 
-#: includes/class-settings.php:734
+#: includes/class-settings.php:736
 msgid "Archive title"
 msgstr ""
 
-#: includes/class-settings.php:734
+#: includes/class-settings.php:736
 msgid "Default: \"{Newsletter name}: every issue\"."
 msgstr ""
 
-#: includes/class-settings.php:735
+#: includes/class-settings.php:737
 msgid "Archive intro"
 msgstr ""
 
-#: includes/class-settings.php:735
+#: includes/class-settings.php:737
 msgid "Default: the tagline."
 msgstr ""
 
-#: includes/class-settings.php:736
+#: includes/class-settings.php:738
 msgid "Subscribe box"
 msgstr ""
 
-#: includes/class-settings.php:736
+#: includes/class-settings.php:738
 msgid "Show the signup box under every issue and on the archive"
 msgstr ""
 
-#: includes/class-settings.php:737
+#: includes/class-settings.php:739
 msgid "Subscribe heading"
 msgstr ""
 
-#: includes/class-settings.php:738
+#: includes/class-settings.php:740
 msgid "Subscribe facts"
 msgstr ""
 
-#: includes/class-settings.php:738
+#: includes/class-settings.php:740
 msgid "One short fact per line, shown with dot bullets under the form."
 msgstr ""
 
-#: includes/class-settings.php:739
+#: includes/class-settings.php:741
 msgid "Issue navigation"
 msgstr ""
 
-#: includes/class-settings.php:739
+#: includes/class-settings.php:741
 msgid "Show previous and next issue links"
 msgstr ""
 
-#: includes/class-settings.php:740
+#: includes/class-settings.php:742
 msgid "Share links"
 msgstr ""
 
-#: includes/class-settings.php:740
+#: includes/class-settings.php:742
 msgid "Show share links under every issue"
 msgstr ""
 
-#: includes/class-settings.php:740
+#: includes/class-settings.php:742
 msgid "X, LinkedIn, Facebook, Bluesky, Threads, WhatsApp, email and copy link. Plain links, no third-party scripts."
 msgstr ""
 
-#: includes/class-settings.php:741
+#: includes/class-settings.php:743
 msgid "External links"
 msgstr ""
 
-#: includes/class-settings.php:741
+#: includes/class-settings.php:743
 msgid "Add rel=\"nofollow noopener\" to every external link in issues"
 msgstr ""
 
-#: includes/class-settings.php:742
+#: includes/class-settings.php:744
 msgid "Open externally"
 msgstr ""
 
-#: includes/class-settings.php:742
+#: includes/class-settings.php:744
 msgid "Open external links in a new tab"
 msgstr ""
 
-#: includes/class-settings.php:743
+#: includes/class-settings.php:745
 msgid "Extra internal hosts"
 msgstr ""
 
-#: includes/class-settings.php:743
+#: includes/class-settings.php:745
 msgid "Hosts treated as internal (no nofollow). The site and its subdomains are always internal. One per line."
 msgstr ""
 
-#: includes/class-settings.php:744
+#: includes/class-settings.php:746
 msgid "Reading"
 msgstr ""
 
-#: includes/class-settings.php:745
+#: includes/class-settings.php:747
 msgid "Issue numbers"
 msgstr ""
 
-#: includes/class-settings.php:745
+#: includes/class-settings.php:747
 msgid "Show \"Issue #12\" on each issue and in the archive"
 msgstr ""
 
-#: includes/class-settings.php:745
+#: includes/class-settings.php:747
 msgid "Counted from the first published issue, oldest first. Paid issues count too."
 msgstr ""
 
-#: includes/class-settings.php:746
+#: includes/class-settings.php:748
 msgid "Cover image"
 msgstr ""
 
-#: includes/class-settings.php:746
+#: includes/class-settings.php:748
 msgid "Show the featured image above the issue title"
 msgstr ""
 
-#: includes/class-settings.php:746
+#: includes/class-settings.php:748
 msgid "Leave off if your issues already open with their own image."
 msgstr ""
 
-#: includes/class-settings.php:747
+#: includes/class-settings.php:749
 msgid "Reading progress"
 msgstr ""
 
-#: includes/class-settings.php:747
+#: includes/class-settings.php:749
 msgid "Show a thin progress bar under the header while reading"
 msgstr ""
 
-#: includes/class-settings.php:747
+#: includes/class-settings.php:749
 msgid "Pure CSS. Browsers without scroll-driven animations simply skip it."
 msgstr ""
 
-#: includes/class-settings.php:748
+#: includes/class-settings.php:750
 msgid "Reading speed (words per minute)"
 msgstr ""
 
-#: includes/class-settings.php:748
+#: includes/class-settings.php:750
 msgid "Used for the \"min read\" estimate. 230 suits most English prose."
 msgstr ""
 
-#: includes/class-settings.php:749
+#: includes/class-settings.php:751
 msgid "Archive"
 msgstr ""
 
-#: includes/class-settings.php:750
+#: includes/class-settings.php:752
 msgid "Archive search"
 msgstr ""
 
-#: includes/class-settings.php:750
+#: includes/class-settings.php:752
 msgid "Show a search box on the issue archive"
 msgstr ""
 
-#: includes/class-settings.php:751
+#: includes/class-settings.php:753
 msgid "RSS feed"
 msgstr ""
 
-#: includes/class-settings.php:751
+#: includes/class-settings.php:753
 msgid "Link the issue feed in the footer and the page head"
 msgstr ""
 
-#: includes/class-settings.php:756
+#: includes/class-settings.php:758
 msgid "Body font"
 msgstr ""
 
-#: includes/class-settings.php:756
+#: includes/class-settings.php:758
 msgid "No site font was found in the Functionalities fonts module or theme.json. \"Site font\" falls back to the system font."
 msgstr ""
 
-#: includes/class-settings.php:757
+#: includes/class-settings.php:759
 msgid "Custom body stack"
 msgstr ""
 
-#: includes/class-settings.php:757
+#: includes/class-settings.php:759
 msgid "Used when Body font is \"Custom\", for example <code>\"Inter\", sans-serif</code>. Load the font below or through another plugin."
 msgstr ""
 
-#: includes/class-settings.php:758
+#: includes/class-settings.php:760
 msgid "Heading font"
 msgstr ""
 
-#: includes/class-settings.php:759
+#: includes/class-settings.php:761
 msgid "Custom heading stack"
 msgstr ""
 
-#: includes/class-settings.php:760
+#: includes/class-settings.php:762
 msgid "Code font stack"
 msgstr ""
 
-#: includes/class-settings.php:760
+#: includes/class-settings.php:762
 msgid "Blank uses the system monospace stack."
 msgstr ""
 
-#: includes/class-settings.php:761
+#: includes/class-settings.php:763
 msgid "Font files"
 msgstr ""
 
-#: includes/class-settings.php:761
+#: includes/class-settings.php:763
 msgid "Optional @font-face rules for FluentHive pages, one per line: <code>Family | https://…/font.woff2 | 400 | normal</code>. Weight can be a range for variable fonts (<code>300 900</code>); style is <code>normal</code> or <code>italic</code>. Upright files are preloaded."
 msgstr ""
 
-#: includes/class-settings.php:762
+#: includes/class-settings.php:764
 msgid "Size and rhythm"
 msgstr ""
 
-#: includes/class-settings.php:763
+#: includes/class-settings.php:765
 msgid "Reading size (px)"
 msgstr ""
 
-#: includes/class-settings.php:763
+#: includes/class-settings.php:765
 msgid "Issue body text on desktop, 14 to 22. Phones get 1px less, never under 16."
 msgstr ""
 
-#: includes/class-settings.php:764
+#: includes/class-settings.php:766
 msgid "Line height"
 msgstr ""
 
-#: includes/class-settings.php:764
+#: includes/class-settings.php:766
 msgid "1.3 to 2.1. Around 1.7 reads well for long issues."
 msgstr ""
 
-#: includes/class-settings.php:765
+#: includes/class-settings.php:767
 msgid "Reading width (px)"
 msgstr ""
 
-#: includes/class-settings.php:765
+#: includes/class-settings.php:767
 msgid "Width of the issue card, 520 to 960. 736 keeps lines near 70 characters at 17px."
 msgstr ""
 
-#: includes/class-settings.php:766
+#: includes/class-settings.php:768
 msgid "Body weight"
 msgstr ""
 
-#: includes/class-settings.php:766
+#: includes/class-settings.php:768
 msgid "Bold text is set 200 heavier."
 msgstr ""
 
-#: includes/class-settings.php:767
+#: includes/class-settings.php:769
 msgid "Heading weight"
 msgstr ""
 
-#: includes/class-settings.php:768
+#: includes/class-settings.php:770
 msgid "Italic accents"
 msgstr ""
 
-#: includes/class-settings.php:768
+#: includes/class-settings.php:770
 msgid "Auto: only when the font has a real italic"
 msgstr ""
 
-#: includes/class-settings.php:768
+#: includes/class-settings.php:770
 msgid "Always"
 msgstr ""
 
-#: includes/class-settings.php:768
-#: includes/class-settings.php:948
+#: includes/class-settings.php:770
+#: includes/class-settings.php:950
 msgid "Never"
 msgstr ""
 
-#: includes/class-settings.php:768
+#: includes/class-settings.php:770
 msgid "Subtitles, captions, quotes and notes. Fonts without an italic file get a slanted fake, which Auto avoids."
 msgstr ""
 
-#: includes/class-settings.php:772
+#: includes/class-settings.php:774
 msgid "Theme isolation"
 msgstr ""
 
-#: includes/class-settings.php:772
+#: includes/class-settings.php:774
 msgid "Detach theme styles, scripts and hooks on FluentHive pages"
 msgstr ""
 
-#: includes/class-settings.php:772
+#: includes/class-settings.php:774
 msgid "WordPress core and every plugin keep working, including Functionalities fonts, Rank Math, Core Forms and Perfmatters."
 msgstr ""
 
-#: includes/class-settings.php:773
+#: includes/class-settings.php:775
 #: modules/src/class-paid-admin.php:122
 msgid "Newsletter page"
 msgstr ""
 
-#: includes/class-settings.php:773
+#: includes/class-settings.php:775
 msgid "Render the newsletter page in the FluentHive design"
 msgstr ""
 
-#: includes/class-settings.php:773
+#: includes/class-settings.php:775
 msgid "Signup card, recent issues, then the page’s own content as a reading card. The page template setting is ignored while this is on."
 msgstr ""
 
-#: includes/class-settings.php:774
+#: includes/class-settings.php:776
 msgid "Recent issues on the newsletter page"
 msgstr ""
 
-#: includes/class-settings.php:774
+#: includes/class-settings.php:776
 msgid "How many recent issues to list, up to 50. Set 0 to hide the section."
 msgstr ""
 
-#: includes/class-settings.php:775
+#: includes/class-settings.php:777
 msgid "Color scheme"
 msgstr ""
 
-#: includes/class-settings.php:776
+#: includes/class-settings.php:778
 msgid "Theme toggle"
 msgstr ""
 
-#: includes/class-settings.php:776
+#: includes/class-settings.php:778
 msgid "Show a light/dark toggle in the header"
 msgstr ""
 
-#: includes/class-settings.php:776
+#: includes/class-settings.php:778
 msgid "Starts from the reader’s system setting. A choice is remembered and shared with the main site’s toggle. Hidden when the scheme is forced to light or dark."
 msgstr ""
 
-#: includes/class-settings.php:777
+#: includes/class-settings.php:779
 msgid "Accent (light)"
 msgstr ""
 
-#: includes/class-settings.php:778
+#: includes/class-settings.php:780
 msgid "Accent (dark)"
 msgstr ""
 
-#: includes/class-settings.php:778
+#: includes/class-settings.php:780
 msgid "Used for buttons and links on dark backgrounds."
 msgstr ""
 
-#: includes/class-settings.php:779
+#: includes/class-settings.php:781
 msgid "Header links"
 msgstr ""
 
-#: includes/class-settings.php:779
+#: includes/class-settings.php:781
 msgid "One per line as <code>Label | URL</code>. A Subscribe button is always added."
 msgstr ""
 
-#: includes/class-settings.php:780
+#: includes/class-settings.php:782
 msgid "Footer note"
 msgstr ""
 
-#: includes/class-settings.php:781
+#: includes/class-settings.php:783
 msgid "Footer links"
 msgstr ""
 
-#: includes/class-settings.php:781
+#: includes/class-settings.php:783
 msgid "One per line as <code>Label | URL</code>."
 msgstr ""
 
-#: includes/class-settings.php:782
+#: includes/class-settings.php:784
 msgid "Privacy policy URL"
 msgstr ""
 
-#: includes/class-settings.php:783
+#: includes/class-settings.php:785
 msgid "Extra CSS"
 msgstr ""
 
-#: includes/class-settings.php:783
+#: includes/class-settings.php:785
 msgid "Loaded after FluentHive’s stylesheet on its pages only."
 msgstr ""
 
-#: includes/class-settings.php:800
+#: includes/class-settings.php:802
 msgid "One-click email drafts"
 msgstr ""
 
-#: includes/class-settings.php:800
+#: includes/class-settings.php:802
 msgid "Drafts are never scheduled or sent. Open FluentCRM → Emails → Campaigns to review and send. Every draft includes Unsubscribe and Manage subscription links, which FluentCRM fills in per recipient. No FluentCRM Automation is needed."
 msgstr ""
 
-#: includes/class-settings.php:802
+#: includes/class-settings.php:804
 msgid "Send drafts to"
 msgstr ""
 
-#: includes/class-settings.php:802
+#: includes/class-settings.php:804
 msgid "Leave empty to use the mirror lists below."
 msgstr ""
 
-#: includes/class-settings.php:803
+#: includes/class-settings.php:805
 msgid "Subject line"
 msgstr ""
 
-#: includes/class-settings.php:803
+#: includes/class-settings.php:805
 msgid "Placeholders: <code>{title}</code>, <code>{newsletter}</code>."
 msgstr ""
 
-#: includes/class-settings.php:804
+#: includes/class-settings.php:806
 msgid "From name"
 msgstr ""
 
-#: includes/class-settings.php:805
+#: includes/class-settings.php:807
 msgid "From email"
 msgstr ""
 
-#: includes/class-settings.php:806
+#: includes/class-settings.php:808
 msgid "Email footer note"
 msgstr ""
 
-#: includes/class-settings.php:806
+#: includes/class-settings.php:808
 msgid "Shown above the Unsubscribe and Manage subscription links."
 msgstr ""
 
-#: includes/class-settings.php:807
+#: includes/class-settings.php:809
 msgid "Campaigns written in FluentCRM"
 msgstr ""
 
-#: includes/class-settings.php:808
+#: includes/class-settings.php:810
 msgid "Mirror campaigns"
 msgstr ""
 
-#: includes/class-settings.php:808
+#: includes/class-settings.php:810
 msgid "Publish newsletters composed directly in FluentCRM as issues once they are sent"
 msgstr ""
 
-#: includes/class-settings.php:809
+#: includes/class-settings.php:811
 msgid "Only campaigns sent to at least one of these lists are mirrored. Customer and transactional sends stay private."
 msgstr ""
 
-#: includes/class-settings.php:811
+#: includes/class-settings.php:813
 msgid "Newsletters sent before FluentHive was installed are held back until you use Mirror past campaigns on the Tools tab."
 msgstr ""
 
-#: includes/class-settings.php:813
+#: includes/class-settings.php:815
 msgid "Mirror lists"
 msgstr ""
 
-#: includes/class-settings.php:814
+#: includes/class-settings.php:816
 msgid "Mirrored issue status"
 msgstr ""
 
-#: includes/class-settings.php:815
+#: includes/class-settings.php:817
 msgid "View in browser"
 msgstr ""
 
-#: includes/class-settings.php:815
+#: includes/class-settings.php:817
 msgid "Send FluentCRM \"view in browser\" links to the matching issue page"
 msgstr ""
 
-#: includes/class-settings.php:816
+#: includes/class-settings.php:818
 msgid "Subscription pages"
 msgstr ""
 
-#: includes/class-settings.php:816
+#: includes/class-settings.php:818
 msgid "FluentCRM serves its own unsubscribe and manage-subscription pages."
 msgstr ""
 
-#: includes/class-settings.php:816
+#: includes/class-settings.php:818
 msgid "Set the preference lists and page in FluentCRM → Settings → Email Settings."
 msgstr ""
 
-#: includes/class-settings.php:826
+#: includes/class-settings.php:828
 msgid "Rybbit"
 msgstr ""
 
-#: includes/class-settings.php:826
+#: includes/class-settings.php:828
 msgid "Load the Rybbit tracking script on FluentHive pages"
 msgstr ""
 
-#: includes/class-settings.php:826
+#: includes/class-settings.php:828
 msgid "The site’s Rybbit tag comes from the theme’s footer scripts, which theme isolation detaches, so FluentHive prints its own copy."
 msgstr ""
 
-#: includes/class-settings.php:827
+#: includes/class-settings.php:829
 msgid "Script URL"
 msgstr ""
 
-#: includes/class-settings.php:828
+#: includes/class-settings.php:830
 msgid "Site ID"
 msgstr ""
 
-#: includes/class-settings.php:829
+#: includes/class-settings.php:831
 msgid "Extra head HTML"
 msgstr ""
 
-#: includes/class-settings.php:829
+#: includes/class-settings.php:831
 msgid "Optional tags printed in the &lt;head&gt; of FluentHive pages, such as another analytics or verification tag."
 msgstr ""
 
-#: includes/class-settings.php:834
-#: includes/class-settings.php:857
+#: includes/class-settings.php:836
+#: includes/class-settings.php:859
 msgid "Paid tiers"
 msgstr ""
 
-#: includes/class-settings.php:834
+#: includes/class-settings.php:836
 msgid "Turn on Paid subscriptions on the Modules tab first."
 msgstr ""
 
-#: includes/class-settings.php:841
+#: includes/class-settings.php:843
 msgid "Consent policy"
 msgstr ""
 
-#: includes/class-settings.php:841
+#: includes/class-settings.php:843
 msgid "Gate Core Forms → FluentCRM signups on a reviewed consent route"
 msgstr ""
 
-#: includes/class-settings.php:841
+#: includes/class-settings.php:843
 msgid "Only registered forms can add contacts, the consent checkbox must carry the exact disclosure on record, spam and existing opt-outs are respected, and consent evidence is saved on the contact. Unregistered forms fail closed."
 msgstr ""
 
 #. translators: %d: number of forms
-#: includes/class-settings.php:846
+#: includes/class-settings.php:848
 #, php-format
 msgid "%d form registered."
 msgid_plural "%d forms registered."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-settings.php:848
+#: includes/class-settings.php:850
 msgid "Your signup form is registered."
 msgstr ""
 
-#: includes/class-settings.php:848
+#: includes/class-settings.php:850
 msgid "Your signup form is not registered yet."
 msgstr ""
 
-#: includes/class-settings.php:851
+#: includes/class-settings.php:853
 msgid "Core Forms has its FluentCRM integration switched off, so no form can add contacts. Turn it on in Core Forms → Modules."
 msgstr ""
 
-#: includes/class-settings.php:853
+#: includes/class-settings.php:855
 msgid "Registered forms"
 msgstr ""
 
-#: includes/class-settings.php:853
+#: includes/class-settings.php:855
 msgid "Register the signup form"
 msgstr ""
 
-#: includes/class-settings.php:853
+#: includes/class-settings.php:855
 msgid "Registers the form chosen on the General tab using its FluentCRM action and consent checkbox. Re-run after editing that form’s action or consent wording."
 msgstr ""
 
-#: includes/class-settings.php:854
+#: includes/class-settings.php:856
 msgid "Consent version"
 msgstr ""
 
-#: includes/class-settings.php:854
+#: includes/class-settings.php:856
 msgid "Saved with every new consent record. Change it when you change the disclosure wording."
 msgstr ""
 
-#: includes/class-settings.php:855
+#: includes/class-settings.php:857
 msgid "Confirm signups"
 msgstr ""
 
-#: includes/class-settings.php:855
+#: includes/class-settings.php:857
 msgid "Send FluentCRM's double opt-in email for every form signup"
 msgstr ""
 
-#: includes/class-settings.php:855
+#: includes/class-settings.php:857
 msgid "New contacts are added as pending and become subscribed when they click the link. Off by default: contacts are added as subscribed and no email is sent."
 msgstr ""
 
-#: includes/class-settings.php:856
+#: includes/class-settings.php:858
 msgid "Paid subscriptions"
 msgstr ""
 
-#: includes/class-settings.php:857
+#: includes/class-settings.php:859
 msgid "Sell newsletter subscriptions through FluentCart"
 msgstr ""
 
-#: includes/class-settings.php:857
+#: includes/class-settings.php:859
 msgid "Recurring plans follow the FluentCart subscription; one-time plans give a fixed term or lifetime access. Paid issues show a preview and the plans, and each tier gets its own FluentCRM list. Set tiers on the Paid tab."
 msgstr ""
 
-#: includes/class-settings.php:858
+#: includes/class-settings.php:860
 msgid "FluentCart"
 msgstr ""
 
-#: includes/class-settings.php:859
+#: includes/class-settings.php:861
 msgid "Lifecycle tags"
 msgstr ""
 
-#: includes/class-settings.php:859
+#: includes/class-settings.php:861
 msgid "Tag FluentCRM contacts from FluentCart purchases, refunds and abandoned checkouts"
 msgstr ""
 
-#: includes/class-settings.php:859
+#: includes/class-settings.php:861
 msgid "A paid order creates a contact and applies purchase tags. The contact is subscribed and added to the customer list only when the buyer agreed at checkout: they ticked FluentCRM's checkout checkbox, or a custom field posted the disclosure below. Existing contacts are never re-subscribed."
 msgstr ""
 
-#: includes/class-settings.php:860
+#: includes/class-settings.php:862
 msgid "Customer list"
 msgstr ""
 
-#: includes/class-settings.php:860
+#: includes/class-settings.php:862
 msgid "FluentCRM list name for paying customers who agreed at checkout."
 msgstr ""
 
-#: includes/class-settings.php:861
+#: includes/class-settings.php:863
 msgid "Checkout disclosure"
 msgstr ""
 
-#: includes/class-settings.php:861
+#: includes/class-settings.php:863
 msgid "Only for a custom checkout field: the exact text it must post as fluenthive_disclosure. FluentCRM's own checkout checkbox needs nothing here; its label is saved as the disclosure. With neither, a purchase never counts as newsletter consent."
 msgstr ""
 
-#: includes/class-settings.php:862
+#: includes/class-settings.php:864
 msgid "Category tags"
 msgstr ""
 
-#: includes/class-settings.php:862
+#: includes/class-settings.php:864
 msgid "One per line as <code>product-category-slug | Tag name</code>. Buyers of products in that category get the tag."
 msgstr ""
 
-#: includes/class-settings.php:863
+#: includes/class-settings.php:865
 msgid "Imports"
 msgstr ""
 
-#: includes/class-settings.php:864
+#: includes/class-settings.php:866
 msgid "Substack publication"
 msgstr ""
 
-#: includes/class-settings.php:864
+#: includes/class-settings.php:866
 msgid "Subdomain only, for example <code>yourname</code> for yourname.substack.com. Used by the importer and relinking."
 msgstr ""
 
-#: includes/class-settings.php:870
+#: includes/class-settings.php:872
 msgid "Turn on the consent policy module first."
 msgstr ""
 
-#: includes/class-settings.php:875
+#: includes/class-settings.php:877
 msgid "Choose a Core Forms signup form on the General tab first."
 msgstr ""
 
 #. translators: %s: form title
-#: includes/class-settings.php:883
+#: includes/class-settings.php:885
 #, php-format
 msgid "“%s” is registered with the consent policy."
 msgstr ""
 
-#: includes/class-settings.php:890
+#: includes/class-settings.php:892
 #: modules/src/class-paid-admin.php:468
 msgid "Not allowed."
 msgstr ""
 
-#: includes/class-settings.php:897
+#: includes/class-settings.php:899
 msgid "License activated. This site now gets FluentHive updates."
 msgstr ""
 
-#: includes/class-settings.php:900
+#: includes/class-settings.php:902
 msgid "License is active."
 msgstr ""
 
-#: includes/class-settings.php:903
+#: includes/class-settings.php:905
 msgid "License disconnected from this site."
 msgstr ""
 
-#: includes/class-settings.php:921
+#: includes/class-settings.php:923
 msgid "Activate your free FluentHive license to get automatic updates."
 msgstr ""
 
-#: includes/class-settings.php:923
-#: includes/class-settings.php:956
+#: includes/class-settings.php:925
+#: includes/class-settings.php:958
 msgid "Activate license"
 msgstr ""
 
-#: includes/class-settings.php:938
+#: includes/class-settings.php:940
 msgid "License"
 msgstr ""
 
-#: includes/class-settings.php:939
+#: includes/class-settings.php:941
 msgid "The license only unlocks automatic updates. Every FluentHive feature works without it."
 msgstr ""
 
-#: includes/class-settings.php:943
+#: includes/class-settings.php:945
 #: modules/src/class-paid-members.php:628
 msgid "Status"
 msgstr ""
 
-#: includes/class-settings.php:943
+#: includes/class-settings.php:945
 #: modules/src/class-paid-admin.php:550
 msgid "Active"
 msgstr ""
 
-#: includes/class-settings.php:943
+#: includes/class-settings.php:945
 msgid "Inactive"
 msgstr ""
 
-#: includes/class-settings.php:944
+#: includes/class-settings.php:946
 msgid "Key"
 msgstr ""
 
-#: includes/class-settings.php:946
+#: includes/class-settings.php:948
 msgid "Plan"
 msgstr ""
 
-#: includes/class-settings.php:948
+#: includes/class-settings.php:950
 #: modules/src/class-paid-members.php:631
 msgid "Expires"
 msgstr ""
 
-#: includes/class-settings.php:950
+#: includes/class-settings.php:952
 msgid "Last checked"
 msgstr ""
 
-#: includes/class-settings.php:953
+#: includes/class-settings.php:955
 msgid "Check license"
 msgstr ""
 
-#: includes/class-settings.php:954
+#: includes/class-settings.php:956
 msgid "Disconnect from this site"
 msgstr ""
 
-#: includes/class-settings.php:956
+#: includes/class-settings.php:958
 msgid "License key"
 msgstr ""
 
-#: includes/class-settings.php:959
+#: includes/class-settings.php:961
 msgid "No key yet? The license is free, for unlimited sites."
 msgstr ""
 
-#: includes/class-settings.php:961
+#: includes/class-settings.php:963
 msgid "Get your free license"
 msgstr ""
 
 #. translators: %d: number of campaigns
-#: includes/class-settings.php:1011
+#: includes/class-settings.php:1013
 msgid "Mirror past campaigns"
 msgstr ""
 
 #. translators: %d: number of campaigns
-#: includes/class-settings.php:1011
+#: includes/class-settings.php:1013
 #, php-format
 msgid "%d newsletter sent before FluentHive was installed is held back. This mirrors it if it went to a mirror list, using the mirrored issue status on the FluentCRM tab."
 msgid_plural "%d newsletters sent before FluentHive was installed are held back. This mirrors the ones sent to a mirror list, using the mirrored issue status on the FluentCRM tab."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/class-settings.php:1020
+#: includes/class-settings.php:1022
 msgid "Publication subdomain"
 msgstr ""
 
@@ -922,82 +922,82 @@ msgstr ""
 msgid "%s feed"
 msgstr ""
 
-#: includes/class-shell.php:298
+#: includes/class-shell.php:314
 msgid "Switch to light mode"
 msgstr ""
 
-#: includes/class-shell.php:299
+#: includes/class-shell.php:315
 msgid "Switch to dark mode"
 msgstr ""
 
-#: includes/class-shell.php:336
+#: includes/class-shell.php:352
 msgid "Skip to content"
 msgstr ""
 
-#: includes/class-shell.php:357
+#: includes/class-shell.php:373
 msgid "Newsletter"
 msgstr ""
 
-#: includes/class-shell.php:363
+#: includes/class-shell.php:379
 msgid "Switch color mode"
 msgstr ""
 
-#: includes/class-shell.php:365
-#: includes/class-shell.php:435
+#: includes/class-shell.php:381
+#: includes/class-shell.php:451
 msgid "Subscribe"
 msgstr ""
 
-#: includes/class-shell.php:385
+#: includes/class-shell.php:401
 msgid "X"
 msgstr ""
 
-#: includes/class-shell.php:386
+#: includes/class-shell.php:402
 msgid "LinkedIn"
 msgstr ""
 
-#: includes/class-shell.php:387
+#: includes/class-shell.php:403
 msgid "Facebook"
 msgstr ""
 
-#: includes/class-shell.php:388
+#: includes/class-shell.php:404
 msgid "Bluesky"
 msgstr ""
 
-#: includes/class-shell.php:389
+#: includes/class-shell.php:405
 msgid "Threads"
 msgstr ""
 
-#: includes/class-shell.php:390
+#: includes/class-shell.php:406
 msgid "WhatsApp"
 msgstr ""
 
-#: includes/class-shell.php:391
+#: includes/class-shell.php:407
 msgid "email"
 msgstr ""
 
-#: includes/class-shell.php:399
+#: includes/class-shell.php:415
 msgid "Share this issue"
 msgstr ""
 
 #. translators: %s: network name, e.g. LinkedIn
-#: includes/class-shell.php:405
+#: includes/class-shell.php:421
 #, php-format
 msgid "Share on %s"
 msgstr ""
 
-#: includes/class-shell.php:407
+#: includes/class-shell.php:423
 msgid "Share by email"
 msgstr ""
 
-#: includes/class-shell.php:413
+#: includes/class-shell.php:429
 msgid "Link copied"
 msgstr ""
 
-#: includes/class-shell.php:413
+#: includes/class-shell.php:429
 msgid "Copy link"
 msgstr ""
 
-#: includes/class-shell.php:456
+#: includes/class-shell.php:472
 msgid "RSS"
 msgstr ""
 
@@ -1089,25 +1089,25 @@ msgid "The store returned incompatible update metadata."
 msgstr ""
 
 #. translators: %s: License settings URL.
-#: includes/licensing/class-updater.php:128
+#: includes/licensing/class-updater.php:135
 #, php-format
 msgid "<a href=\"%s\">Activate your FluentHive license</a> to update."
 msgstr ""
 
-#: includes/licensing/class-updater.php:269
-#: includes/licensing/class-updater.php:272
+#: includes/licensing/class-updater.php:276
+#: includes/licensing/class-updater.php:279
 msgid "A licensed FluentHive update is not available. Check the license and try again."
 msgstr ""
 
-#: includes/licensing/class-updater.php:276
+#: includes/licensing/class-updater.php:283
 msgid "The FluentHive update could not be downloaded. Try again."
 msgstr ""
 
-#: includes/licensing/class-updater.php:286
+#: includes/licensing/class-updater.php:293
 msgid "The update does not contain a valid FluentHive plugin."
 msgstr ""
 
-#: includes/licensing/class-updater.php:290
+#: includes/licensing/class-updater.php:297
 msgid "The update package does not match the FluentHive release."
 msgstr ""
 
