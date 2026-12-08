@@ -164,8 +164,10 @@ final class Shell {
 
 	public static function assets(): void {
 		self::dequeue_theme_assets();
-		$file = FLUENTHIVE_DIR . 'assets/fluenthive.css';
-		wp_enqueue_style( 'fluenthive', FLUENTHIVE_URL . 'assets/fluenthive.css', array(), (string) filemtime( $file ) );
+		// The minified copy unless SCRIPT_DEBUG is on or it is missing (bin/minify.sh writes it).
+		$rel  = ( defined( 'SCRIPT_DEBUG' ) && SCRIPT_DEBUG ) || ! is_readable( FLUENTHIVE_DIR . 'assets/fluenthive.min.css' ) ? 'assets/fluenthive.css' : 'assets/fluenthive.min.css';
+		$file = FLUENTHIVE_DIR . $rel;
+		wp_enqueue_style( 'fluenthive', FLUENTHIVE_URL . $rel, array(), (string) filemtime( $file ) );
 		wp_add_inline_style( 'fluenthive', self::inline_css() );
 	}
 
