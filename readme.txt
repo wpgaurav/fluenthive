@@ -4,7 +4,7 @@ Tags: newsletter, fluentcrm, email archive, substack import, beehiiv
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -78,6 +78,9 @@ Yes, from Settings → Tools or with `wp fluenthive import-substack <slug>...`.
     wp fluenthive paid members|reconcile|sweep|grant|revoke|access [<args>]
 
 == Changelog ==
+
+= 1.1.3 =
+* Improved: issue pages load a minified copy of the FluentHive stylesheet (about 2 KB smaller). With SCRIPT_DEBUG on, the readable source loads instead.
 
 = 1.1.2 =
 * On sites running the Stackless theme with its dark mode, the light/dark toggle on issue pages shares the reader's choice with the rest of the site, so a reader who picks dark mode on your site gets dark mode on your newsletter pages too.

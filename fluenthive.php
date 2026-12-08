@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       FluentHive
  * Description:       Send better FluentCRM newsletters. Beehiiv- and Ghost-style publishing for FluentCRM: a public web archive of issues, paid tiers sold through FluentCart, a theme-free reading page with light/dark mode, one-click FluentCRM campaign drafts, Substack import, and optional consent and FluentCart modules.
- * Version:           1.1.2
+ * Version:           1.1.3
  * Requires at least: 6.6
  * Requires PHP:      8.1
  * Author:            Gaurav Tiwari
@@ -15,7 +15,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FLUENTHIVE_VERSION', '1.1.2' );
+define( 'FLUENTHIVE_VERSION', '1.1.3' );
 define( 'FLUENTHIVE_FILE', __FILE__ );
 define( 'FLUENTHIVE_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FLUENTHIVE_URL', plugin_dir_url( __FILE__ ) );
