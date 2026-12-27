@@ -4,9 +4,10 @@
  * size, line height, width and weights, and any extra @font-face rules.
  *
  * "Site font" detects what the site already loads, in this order: the Functionalities
- * fonts module (its assigned body font, else its first font), then the theme.json
- * body font. Both outputs survive theme isolation, so the font keeps loading on
- * FluentHive pages without a second copy.
+ * fonts module (its assigned body font, else its first font), the Stackless theme's
+ * Typography choice, then the theme.json body font. Functionalities and theme.json
+ * output survive theme isolation; Stackless prints its @font-face rules in theme CSS
+ * that FluentHive pages do not load, so css() and preload() repeat them here.
  */
 
 namespace FluentHive;
@@ -20,7 +21,7 @@ final class Typography {
 
 	/** Choices for the body and heading font selects. */
 	public static function choices( bool $heading = false ): array {
-		$site  = self::site_family();
+		$site  = self::site_family( $heading ? 'heading' : 'body' );
 		$out   = $heading ? array( 'body' => __( 'Same as body text', 'fluenthive' ) ) : array();
 		$out  += array(
 			/* translators: %s: detected font family, or "none detected" */
@@ -34,12 +35,59 @@ final class Typography {
 
 	/**
 	 * The site's own text font: ['family' => ..., 'source' => ..., 'italic' => bool] or null.
+	 * $where is 'body' or 'heading'; only Stackless keeps a separate heading font.
 	 */
-	public static function site_family(): ?array {
-		static $cache = false;
-		if ( false !== $cache ) {
-			return $cache;
+	public static function site_family( string $where = 'body' ): ?array {
+		static $memo = array();
+		if ( array_key_exists( $where, $memo ) ) {
+			return $memo[ $where ];
 		}
+		$memo[ $where ] = self::detect( $where );
+		return $memo[ $where ];
+	}
+
+	/** The Stackless theme's Typography choice for body or headings, or null. */
+	private static function stackless_family( string $where ): ?array {
+		if ( ! function_exists( 'stackless_theme_design_font' ) ) {
+			return null;
+		}
+		$stack = trim( (string) stackless_theme_design_font( $where ) );
+		if ( '' === $stack ) {
+			return null;
+		}
+		$family = self::clean_family( $stack );
+		if ( '' === $family || in_array( strtolower( $family ), array( 'system-ui', '-apple-system', 'ui-monospace', 'ui-rounded', 'charter', 'seravek', 'avenir' ), true ) ) {
+			return null; // a system stack: the shell's own system/serif choices already cover it
+		}
+		$italic = false;
+		$slug   = function_exists( 'stackless_theme_design_bundled_font' ) ? (string) stackless_theme_design_bundled_font( $where ) : '';
+		if ( '' !== $slug && function_exists( 'stackless_theme_bundled_fonts' ) ) {
+			foreach ( (array) ( stackless_theme_bundled_fonts()[ $slug ]['faces'] ?? array() ) as $face ) {
+				$italic = $italic || 'italic' === ( $face[2] ?? '' );
+			}
+		}
+		return array(
+			'family' => $family,
+			'source' => 'Stackless',
+			'italic' => $italic,
+		);
+	}
+
+	/** True when a "Site font" choice resolves to the Stackless theme's font. */
+	private static function uses_stackless(): bool {
+		foreach ( array( 'body' => 'font_body', 'heading' => 'font_heading' ) as $where => $key ) {
+			$choice = (string) Settings::get( $key );
+			if ( 'heading' === $where && ( 'body' === $choice || '' === $choice ) ) {
+				continue;
+			}
+			if ( 'site' === $choice && 'Stackless' === ( self::site_family( $where )['source'] ?? '' ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	private static function detect( string $where ): ?array {
 		$cache = null;
 
 		$fx = get_option( 'functionalities_fonts' );
@@ -69,6 +117,14 @@ final class Typography {
 				);
 				return $cache;
 			}
+		}
+
+		$stackless = self::stackless_family( $where );
+		if ( ! $stackless && 'heading' === $where ) {
+			$stackless = self::stackless_family( 'body' );
+		}
+		if ( $stackless ) {
+			return $stackless;
 		}
 
 		if ( function_exists( 'wp_get_global_styles' ) && function_exists( 'wp_get_global_settings' ) ) {
@@ -111,7 +167,7 @@ final class Typography {
 	}
 
 	/** A CSS font-family value for one choice. */
-	private static function stack( string $choice, string $custom ): string {
+	private static function stack( string $choice, string $custom, string $where = 'body' ): string {
 		switch ( $choice ) {
 			case 'system':
 				return self::SYSTEM;
@@ -121,7 +177,7 @@ final class Typography {
 				$custom = self::sanitize_stack( $custom );
 				return '' !== $custom ? $custom . ',' . self::SYSTEM : self::SYSTEM;
 			default:
-				$site = self::site_family();
+				$site = self::site_family( $where );
 				return $site ? '"' . $site['family'] . '",' . self::SYSTEM : self::SYSTEM;
 		}
 	}
@@ -141,7 +197,7 @@ final class Typography {
 		if ( 'body' === $choice || '' === $choice ) {
 			return 'var(--fh-font)';
 		}
-		return self::stack( $choice, (string) Settings::get( 'font_heading_custom' ) );
+		return self::stack( $choice, (string) Settings::get( 'font_heading_custom' ), 'heading' );
 	}
 
 	/**
@@ -212,6 +268,9 @@ final class Typography {
 
 	/** Preload the upright custom faces before the stylesheet. */
 	public static function preload(): void {
+		if ( self::uses_stackless() && function_exists( 'stackless_theme_font_preload' ) ) {
+			stackless_theme_font_preload();
+		}
 		foreach ( self::faces() as $face ) {
 			if ( 'normal' === $face['style'] ) {
 				printf( '<link rel="preload" href="%s" as="font" type="font/%s" crossorigin>' . "\n", esc_url( $face['url'] ), esc_attr( 'truetype' === self::format( $face['url'] ) ? 'ttf' : self::format( $face['url'] ) ) );
@@ -221,7 +280,7 @@ final class Typography {
 
 	/** Custom properties and @font-face rules appended to the shell stylesheet. */
 	public static function css(): string {
-		$css = '';
+		$css = ( self::uses_stackless() && function_exists( 'stackless_theme_font_face_css' ) ) ? (string) stackless_theme_font_face_css() : '';
 		foreach ( self::faces() as $face ) {
 			$css .= sprintf(
 				'@font-face{font-family:"%s";font-style:%s;font-weight:%s;font-display:swap;src:url(%s) format("%s")}',

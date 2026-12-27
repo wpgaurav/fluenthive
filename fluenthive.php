@@ -31,6 +31,7 @@ require_once FLUENTHIVE_DIR . 'includes/class-shell.php';
 require_once FLUENTHIVE_DIR . 'includes/class-crm-bridge.php';
 require_once FLUENTHIVE_DIR . 'includes/class-email.php';
 require_once FLUENTHIVE_DIR . 'includes/class-crm-store.php';
+require_once FLUENTHIVE_DIR . 'includes/class-subscribers.php';
 require_once FLUENTHIVE_DIR . 'includes/class-migrator.php';
 require_once FLUENTHIVE_DIR . 'includes/licensing/class-client.php';
 require_once FLUENTHIVE_DIR . 'includes/licensing/class-secrets.php';
@@ -64,6 +65,7 @@ FluentHive\Links::init();
 FluentHive\Shell::init();
 FluentHive\CRM_Bridge::init();
 FluentHive\Email::init();
+FluentHive\Subscribers::init();
 ( new FluentHive\Licensing\Updater() )->register();
 
 register_activation_hook(

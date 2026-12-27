@@ -755,7 +755,7 @@ final class Settings {
 
 	private static function tab_typography( array $s ): void {
 		$site = Typography::site_family();
-		self::select( $s, 'font_body', __( 'Body font', 'fluenthive' ), Typography::choices(), $site ? sprintf( 'Detected <code>%s</code> from %s. It loads on FluentHive pages through the same source, so there is no second download.', esc_html( $site['family'] ), esc_html( $site['source'] ) ) : __( 'No site font was found in the Functionalities fonts module or theme.json. "Site font" falls back to the system font.', 'fluenthive' ) );
+		self::select( $s, 'font_body', __( 'Body font', 'fluenthive' ), Typography::choices(), $site ? sprintf( 'Detected <code>%s</code> from %s. FluentHive pages load the same font files, so there is no second download.', esc_html( $site['family'] ), esc_html( $site['source'] ) ) : __( 'No site font was found in the Functionalities fonts module, the Stackless theme or theme.json. "Site font" falls back to the system font.', 'fluenthive' ) );
 		self::text( $s, 'font_body_custom', __( 'Custom body stack', 'fluenthive' ), __( 'Used when Body font is "Custom", for example <code>"Inter", sans-serif</code>. Load the font below or through another plugin.', 'fluenthive' ), 'large-text code' );
 		self::select( $s, 'font_heading', __( 'Heading font', 'fluenthive' ), Typography::choices( true ) );
 		self::text( $s, 'font_heading_custom', __( 'Custom heading stack', 'fluenthive' ), '', 'large-text code' );

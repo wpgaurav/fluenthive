@@ -259,6 +259,47 @@ body.fluenthive{margin:0;background:var(--fh-canvas);color:var(--fh-body);
 .fh-prose details > :not(summary){margin:0;padding:14px 20px 18px}
 @media (max-width:640px){.fh-hero__body{padding-left:18px;padding-right:18px}.fh-recent__all{padding:.75rem 14px}}
 
+/* newsletter page polish: nothing under 16px, calmer meta, clearer rows */
+.fh-landing .fh-mail__sender,.fh-landing .fh-mail__meta,.fh-landing .fh-facts,.fh-landing .fh-hero__alt,.fh-landing .fh-recent__all{font-size:1rem}
+.fh-landing .fh-mail__meta{gap:.25rem 1.5rem}
+.fh-landing .fh-hero .fh-mail__dek{font-size:1.1875rem;line-height:1.55}
+.fh-landing .fh-hero .fh-sub__form{max-width:34rem;margin-inline:auto}
+.fluenthive.fh-landing .fh-sub__form :is(.cf-jn__consent,.cf-wbp__consent,.cf-messages){font-size:1rem;line-height:1.5;text-align:left}
+.fluenthive.fh-landing .fh-sub__form :is(.cf-jn__consent,.cf-wbp__consent) input{width:1.125rem;height:1.125rem}
+.fh-landing .fh-hero .fh-facts{gap:.5rem 1.5rem;margin-top:1.25rem}
+.fh-landing .fh-year h2{padding:1.125rem 1.5rem;font-size:1rem;font-weight:600;color:var(--fh-ink)}
+.fluenthive.fh-landing .fh-row{grid-template-columns:5rem minmax(0,1fr) auto;padding:1.25rem 1.5rem}
+.fh-landing .fh-row time{font-size:1rem;color:var(--fh-muted);font-variant-numeric:tabular-nums}
+.fh-landing .fh-row__t{font-size:1.125rem}
+.fh-landing .fh-row__d{font-size:1rem}
+.fh-landing .fh-prose summary{font-size:1.0625rem}
+.fh-landing .fh-paywall__intro,.fh-landing .fh-tier__desc,.fh-landing .fh-plan__name,.fh-landing .fh-plan__price,.fh-landing .fh-plans small,.fh-landing .fh-paywall__note{font-size:1rem}
+.fh-landing .fh-tier{padding:1.25rem}
+@media (max-width:640px){.fluenthive.fh-landing .fh-row{grid-template-columns:minmax(0,1fr) auto;padding:1rem 14px}.fh-landing .fh-hero .fh-mail__dek{font-size:1.0625rem}}
+
+/* newsletter page spacing: tighter page edges, plans card, rows and prose */
+.fh-main.fh-landing{padding-top:clamp(1rem, .5rem + 1.5vw, 1.75rem);padding-bottom:clamp(2rem, 1.5rem + 1.5vw, 3rem)}
+.fh-landing .fh-plans .fh-plans__in{padding:clamp(1.5rem, 1.1rem + 1.2vw, 2rem) clamp(1.25rem, .75rem + 2vw, 2.25rem)}
+.fh-landing .fh-plans .fh-sub__icon{width:40px;height:40px}
+.fh-landing .fh-plans .fh-sub__icon .fh-icon{width:20px;height:20px}
+.fh-landing .fh-plans h2{margin-top:.625rem}
+.fh-landing .fh-tiers{margin-top:1.25rem;gap:.875rem}
+.fh-landing .fh-tier__plans{padding-top:.875rem}
+.fluenthive.fh-landing .fh-row{padding-top:1rem;padding-bottom:1rem}
+.fh-landing .fh-recent__all{padding-top:.5rem;padding-bottom:.5rem}
+.fh-landing .fh-landing__content .fh-mail__body{padding-top:clamp(1.5rem, 1.1rem + 1.2vw, 2rem);padding-bottom:clamp(1.5rem, 1.1rem + 1.2vw, 2rem)}
+.fh-landing .fh-prose > h2:not(:first-child){margin-top:2.25rem}
+.fh-landing .fh-prose > h3{margin-top:1.5rem}
+.fh-landing .fh-landing__cta{margin-top:2rem}
+@media (max-width:640px){
+  .fh-main.fh-landing{padding:1.25rem 10px 2rem}
+  .fh-landing .fh-plans .fh-plans__in{padding:1.25rem 14px}
+  .fh-landing .fh-tier{padding:1rem}
+  .fluenthive.fh-landing .fh-plan{padding:.5rem .75rem}
+  .fh-landing .fh-landing__content .fh-mail__body{padding-top:1.25rem;padding-bottom:1.5rem}
+  .fh-landing .fh-prose > h2:not(:first-child){margin-top:2rem}
+}
+
 /* paid issues: lock badge, paywall, plans */
 .fh-badge{display:inline-flex;align-items:center;gap:.3rem;margin-left:.5rem;padding:.1rem .5rem;border:1px solid color-mix(in srgb,var(--fh-accent) 40%,var(--fh-line));border-radius:999px;font-size:var(--fh-t8);font-weight:600;font-style:normal;line-height:1.5;color:var(--fh-accent);vertical-align:middle;white-space:nowrap}
 .fh-badge .fh-icon{width:12px;height:12px}
